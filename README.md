@@ -1,122 +1,67 @@
-<h1 align="center">Olá 👋, Sou Erik Scarcela Araujo</h1>
-<h3 align="center">Um Desenvolvedor FullStack de Santo André, SP</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+  <img alt="Erik Scarcela Araujo. Desenvolvedor Full Stack com C#, .NET, Angular e SQL Server." src="assets/banner-dark.png" width="100%">
+</picture><p align="right"><sub><b>Português</b> &nbsp;·&nbsp; <a href="README.md">English</a></sub></p>Sou desenvolvedor full stack de Santo André, SP. Atuo no AssinaWeb, uma plataforma de assinatura eletrônica, onde desenvolvo funcionalidades de fluxos de assinatura, cadastro de usuários e integrações com serviços externos.
 
-<hr>
+Tenho interesse em oportunidades júnior em back-end .NET ou desenvolvimento full stack.
 
-Apaixonado por programação, me esforço para criar sites e aplicativos excepcionais que não apenas respondam a desafios reais, mas também tenham uma ótima aparência em todos os dispositivos. Atualmente, estou em busca de oportunidades para aprimorar e aplicar minhas habilidades em um ambiente profissional.
+Projeto pessoal · MacroStudio, aplicação desktop com um editor visual para montar e executar rotinas de automação.
 
-<hr>
+Tecnologias
+<table>
+  <tr>
+    <td><b>Linguagens</b></td>
+    <td>C# &nbsp;/&nbsp; SQL &nbsp;/&nbsp; TypeScript &nbsp;/&nbsp; JavaScript</td>
+  </tr>
+  <tr>
+    <td><b>Back-end</b></td>
+    <td>.NET &nbsp;/&nbsp; ASP.NET MVC &nbsp;/&nbsp; ASP.NET Core Web API &nbsp;/&nbsp; Node.js &nbsp;/&nbsp; Express</td>
+  </tr>
+  <tr>
+    <td><b>Front-end</b></td>
+    <td>Angular &nbsp;/&nbsp; Ionic &nbsp;/&nbsp; React &nbsp;/&nbsp; HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; Sass &nbsp;/&nbsp; Bootstrap</td>
+  </tr>
+  <tr>
+    <td><b>Desktop</b></td>
+    <td>WPF &nbsp;/&nbsp; MVVM &nbsp;/&nbsp; OpenCvSharp</td>
+  </tr>
+  <tr>
+    <td><b>Banco de dados e acesso a dados</b></td>
+    <td>SQL Server &nbsp;/&nbsp; PostgreSQL &nbsp;/&nbsp; MySQL &nbsp;/&nbsp; MongoDB &nbsp;/&nbsp; Dapper &nbsp;/&nbsp; Entity Framework</td>
+  </tr>
+  <tr>
+    <td><b>Testes e ferramentas</b></td>
+    <td>Cypress &nbsp;/&nbsp; Postman &nbsp;/&nbsp; Docker &nbsp;/&nbsp; Git</td>
+  </tr>
+</table>
+Projetos em destaque
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/erikscar/macro-studio"><b>MacroStudio</b></a><br>
+      <sub>Editor visual para montar rotinas de automação com ações de mouse e teclado, detecção de imagens e intervalos de espera.</sub><br><br>
+      <code>C#</code> <code>.NET</code> <code>WPF</code> <code>OpenCvSharp</code> <code>SQL Server LocalDB</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/erikscar/crud-aspnet"><b>CRUD com Entity Framework</b></a><br>
+      <sub>Aplicação web para gerenciar fornecedores, vendas e departamentos, com acesso a dados via Entity Framework.</sub><br><br>
+      <code>.NET</code> <code>Entity Framework</code> <code>Bootstrap</code> <code>MySQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/erikscar/swift-cart"><b>SwiftCart</b></a><br>
+      <sub>Simulação de e-commerce com catálogo de produtos, carrinho e favoritos. A interface em React consome uma API em Node.js.</sub><br><br>
+      <code>React</code> <code>JavaScript</code> <code>Node.js</code> <code>Express</code> <code>MySQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/erikscar/TaskTwist"><b>TaskTwist</b></a><br>
+      <sub>Gerenciador de tarefas e checklists com páginas renderizadas no servidor e dados armazenados no MongoDB.</sub><br><br>
+      <code>Node.js</code> <code>Express</code> <code>EJS</code> <code>MongoDB</code>
+    </td>
+  </tr>
+</table><sub>Veja também · <a href="https://github.com/erikscar/weather-card-app">WeatherCard</a> · <a href="https://weather-card-app-silk.vercel.app/">demonstração</a></sub>
 
-<h2 align="center" padding-bottom="20px">Linguagens</h2>
-
-<div align="center">
-  <img src="https://icongr.am/devicon/html5-original-wordmark.svg?size=128&color=currentColor" alt="html5" width="75" height="75"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/css3/css3-plain-wordmark.svg" alt="css3" width="75" height="75"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/javascript/javascript-plain.svg" alt="javascript" width="75" height="75"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="typescript" width="75" height="75"/> 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" alt="sass" width="75" height="75"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original-wordmark.svg" alt="bootstrap" width="75" height="75" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" alt="react" width="75" height="75" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" alt="angular" width="75" height="75"/> 
-  <img src="https://icongr.am/devicon/nodejs-original.svg?size=128&color=currentColor" alt="nodejs" width="75" height="75" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="expressjs" width="75" height="75" />
-  <img src="https://icongr.am/devicon/csharp-original.svg?size=128&color=currentColor" alt="csharp" width="75" height="75" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" alt="dotnet" width="75" height="75" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="75" height="75"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="75" height="75"/> 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" alt="sqlserver" width="75" height="75" />
-</div>
-
-<br>
-<br>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=erikscar&layout=compact&langs_count=6&theme=dark" />
-</p>
-
-## Contatos
-- 📧 **E-mail para contato**: [erikscarcela@gmail.com](mailto:erikscarcela@gmail.com)
-- 🔗 **LinkedIn**: [linkedin.com/in/erik-scarcela](https://www.linkedin.com/in/erik-scarcela/)
-
-Obrigado por visitar meu perfil! 🚀
-
-<h2 align="center">Projetos em Destaque</h2>
-<br>
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%">
-        <h3 align="center">SwiftCart</h3>
-        <div align="center">
-          <img src="https://live.staticflickr.com/65535/53833277034_6c36d81c07_h.jpg" height="300" alt="SwiftCart"/>
-          <br><br>
-          <p>
-            <a href="https://github.com/erikscar/swift-cart" target="blank">
-              <img src="https://img.shields.io/badge/Repo-lightgrey?style=for-the-badge&logo=github"/>
-            </a>
-          </p>
-          <p><strong>ReactJS, JavaScript, CSS3, NodeJS, ExpressJS and MySQL</strong></p>
-          <p>
-            Projeto de simulação de e-commerce usando ReactJS para a interface do usuário, JavaScript para funcionalidades dinâmicas, NodeJS para o backend, ExpressJS para o servidor web e MySQL para o banco de dados. Ele oferece operações CRUD para produtos, carrinhos e favoritos, cujo principal objetivo foi criar uma experiência de compra online intuitiva e agradável.
-          </p>
-        </div>
-      </td>
-      <td width="50%">
-        <h3 align="center">WeatherCard</h3>
-        <div align="center">
-          <a href="https://weather-card-app-silk.vercel.app/" target="blank">
-            <img src="https://live.staticflickr.com/65535/53832053417_f312820db6_h.jpg" height="300" alt="WeatherCard"/>
-          </a>
-          <br><br>
-          <p>
-            <a href="https://github.com/erikscar/weather-card-app" target="blank">
-              <img src="https://img.shields.io/badge/Repo-lightgrey?style=for-the-badge&logo=github"/>
-            </a>
-          </p>
-          <p><strong>HTML5, CSS3 and JavaScript</strong></p>
-          <p>
-            O projeto do site de busca de clima utiliza JavaScript, HTML e CSS para a interface do usuário, integrando a Open Weather API para fornecer informações meteorológicas de uma cidade específica com base na entrada do usuário. Os usuários podem inserir o nome de uma cidade e receber atualizações em tempo real sobre as condições climáticas. O design responsivo garante uma interação fluida em diferentes dispositivos.
-          </p>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%">
-        <h3 align="center">TaskTwist</h3>
-        <div align="center">
-          <img src="https://live.staticflickr.com/65535/53833245893_031130b17d_h.jpg" height="300" alt="TaskTwist"/>
-          <br><br>
-          <p>
-            <a href="https://github.com/erikscar/TaskTwist" target="_blank">
-              <img src="https://img.shields.io/badge/Repo-lightgrey?style=for-the-badge&logo=github"/>
-            </a>
-          </p>
-          <p><strong>EJS, CSS3, NodeJS, ExpressJS and MongoDB</strong></p>
-          <p>
-            O projeto de CRUD de tarefas e checklists utiliza EJS, CSS3, NodeJS, ExpressJS e MongoDB. Ele oferece funcionalidades para criar, ler, atualizar e excluir tarefas e checklists, proporcionando uma experiência do usuário intuitiva e eficiente. Os usuários podem gerenciar suas tarefas e checklists de forma fluida, com atualizações em tempo real e um design responsivo que garante uma interação perfeita em diferentes dispositivos. A integração dessas tecnologias assegura um desempenho robusto e facilidade de uso.
-          </p>
-        </div>
-      </td>
-      <td width="50%">
-        <h3 align="center">CRUD Entity Framework</h3>
-        <div align="center">
-          <img src="https://live.staticflickr.com/65535/53833251953_3fdab74747_b.jpg" height="300" alt="CRUD-Entity-Framework"/>
-          <br><br>
-          <p>
-            <a href="https://github.com/erikscar/crud-aspnet" target="blank">
-              <img src="https://img.shields.io/badge/Repo-lightgrey?style=for-the-badge&logo=github"/>
-            </a>
-          </p>
-          <p><strong>.NET, Entity Framework, Bootstrap and MySQL</strong></p>
-          <p>
-            O projeto de CRUD para fornecedores, vendas e departamentos utiliza .NET, Entity Framework, Bootstrap e MySQL. Ele oferece funcionalidades para criar, ler, atualizar e excluir registros de fornecedores, vendas e departamentos, proporcionando uma experiência intuitiva e eficiente para o usuário. Os usuários podem gerenciar seus dados de forma fluida, com atualizações em tempo real e um design responsivo que garante uma interação perfeita em diversos dispositivos. A integração dessas tecnologias assegura um desempenho robusto e facilidade de uso.
-          </p>
-        </div>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<hr>
-<br>
+Contatos
+LinkedIn  ·  E-mail
