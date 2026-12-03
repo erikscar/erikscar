@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-erikscar.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-erikscar.png">
-  <img alt="Erik Scarcela Araujo. Desenvolvedor Full Stack com C#, .NET, Angular e SQL Server." src="assets/banner-dark.png" width="100%">
-</picture><p align="right"><sub><b>Português</b> &nbsp;·&nbsp; <a href="README.md">English</a></sub></p>Sou desenvolvedor full stack de Santo André, SP. Atuo no AssinaWeb, uma plataforma de assinatura eletrônica, onde desenvolvo funcionalidades de fluxos de assinatura, cadastro de usuários e integrações com serviços externos.
+![Erik Scarcela Araujo — Full Stack Developer](./banner-erikscar.png)
 
 Tenho interesse em oportunidades júnior em back-end .NET ou desenvolvimento full stack.
 
